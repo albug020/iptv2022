@@ -3,3 +3,5 @@
 https://htv-rrs.mts.ru/mts/online/pltv/874983813493322240/874983813493322240.mpd$OPT:adaptive-use-avdemux$OPT:avdemux-options={decryption_key=3f9dccee25b183eba866ec68fab43c40}
 #EXTINF:-1 group-title="Кино",.black ᴴᴰ
 https://s81169.cdn.ngenix.net/mdrm/CH_BLACKHD/manifest.mpd?token=dfYWM4NDJkOTcxODE2Mzk2ODFhMGQ3MWQ5YjMwOWM4M2M
+#EXTINF:-1 group-title="Кино",Русский детектив
+https://s81169.cdn.ngenix.net/mdrm/CH_C04_RUSSIANDETECTIVE/manifest.mpd?token=dfY2ZhZGVmMGVkYmYwOTE0ZjhmYmZmNmE3NTNiNWFjZTk$OPT:adaptive-logic=highest$OPT:adaptive-maxheight=450$OPT:no-spu$OPT:INT-SCRIPT-PARAMS=winktv$OPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 4.0.0.2) AppleWebkit/605.1.15 (KHTML, like Gecko) SamsungBrowser/9.2 TV Safari/605.1.15
