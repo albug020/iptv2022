@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/79c5b49d-0a06-4f3e-a842-593bc3ac83b7/300x450" group-title="Фильмы",Орудия (2025) (Дубляж [Rus, Movie Dubbing, 4K, SDR])
 https://htv-rrs.mts.ru/mts/online/pltv/874983813493322240/874983813493322240.mpd$OPT:adaptive-use-avdemux$OPT:avdemux-options={decryption_key=3f9dccee25b183eba866ec68fab43c40}
+#EXTINF:-1 group-title="Кино",.black ᴴᴰ
+https://s81169.cdn.ngenix.net/mdrm/CH_BLACKHD/manifest.mpd?token=dfYWM4NDJkOTcxODE2Mzk2ODFhMGQ3MWQ5YjMwOWM4M2M
